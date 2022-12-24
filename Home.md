@@ -4,6 +4,6 @@ Welcome to Selfbook wiki!
 
 + [Background Overview](background-overview)
 + [MVP list](mvp-list)
-+ [Sample State](sample-state)
++ [Technologies Used](technologies-used)
 + [Frontend routes](frontend-routes)
 + [Backend routes](backend-routes)
