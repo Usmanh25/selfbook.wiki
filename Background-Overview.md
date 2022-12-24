@@ -1,4 +1,4 @@
-Selfbook is a social media platform in which users can post statuses and pictures. Users Songs and albums will provide information on song lyrics, chord/instrumental data, band information, potentially event information, and Spotify link/api.
+Selfbook is a social media platform in which users can add friends and make posts. Posts consist of written statuses or photos, which contain a reference to a user's personal profile. 
 
 Selfbook features:
 - A database to store user sign in information and post references
