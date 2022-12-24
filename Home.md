@@ -5,5 +5,4 @@ Welcome to Selfbook wiki!
 + [Background Overview](background-overview)
 + [MVP list](mvp-list)
 + [Technologies Used](technologies-used)
-+ [Frontend routes](frontend-routes)
-+ [Backend routes](backend-routes)
+
